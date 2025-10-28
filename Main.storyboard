@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="lab3" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="arrowshape.left.arrowshape.right.fill" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="1aE-aC-FAR">
+                                <rect key="frame" x="76" y="61.333333333333314" width="241" height="123.66666666666666"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="128" id="XTr-O6-uJr"/>
+                                </constraints>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Сповіщення" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Tgd-MO-RT9">
+                                <rect key="frame" x="76" y="227" width="96" height="31"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="96" id="XZU-NE-BuS"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <switch opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" contentHorizontalAlignment="center" contentVerticalAlignment="center" on="YES" translatesAutoresizingMaskIntoConstraints="NO" id="j5g-9j-4zo">
+                                <rect key="frame" x="270" y="227" width="49" height="31"/>
+                            </switch>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="HpQ-Db-3Kf">
+                                <rect key="frame" x="76" y="304" width="241" height="34"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="yJr-Tc-0yI">
+                                <rect key="frame" x="144" y="516" width="105" height="35"/>
+                                <color key="backgroundColor" systemColor="systemGreenColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Save">
+                                    <color key="baseForegroundColor" systemColor="labelColor"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="saveButtonTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="NKJ-fD-WPW"/>
+                                </connections>
+                            </button>
+                            <pickerView contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="533-z1-EsR">
+                                <rect key="frame" x="0.0" y="346" width="393" height="162"/>
+                                <autoresizingMask key="autoresizingMask" widthSizable="YES" flexibleMaxY="YES"/>
+                            </pickerView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Введіть своє і`мя" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="X5D-3U-XPG">
+                                <rect key="frame" x="76" y="275" width="139" height="21"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="1aE-aC-FAR" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="76" id="1lH-Bz-IBv"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="yJr-Tc-0yI" secondAttribute="bottom" constant="267" id="2sh-MO-E5x"/>
+                            <constraint firstItem="yJr-Tc-0yI" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="144" id="768-kM-lHy"/>
+                            <constraint firstItem="j5g-9j-4zo" firstAttribute="leading" secondItem="Tgd-MO-RT9" secondAttribute="trailing" constant="98" id="86l-z9-JNC"/>
+                            <constraint firstItem="HpQ-Db-3Kf" firstAttribute="top" secondItem="Tgd-MO-RT9" secondAttribute="bottom" constant="46" id="8Ge-8L-DwV"/>
+                            <constraint firstItem="HpQ-Db-3Kf" firstAttribute="leading" secondItem="Tgd-MO-RT9" secondAttribute="leading" id="FjI-F9-QOH"/>
+                            <constraint firstItem="Tgd-MO-RT9" firstAttribute="top" secondItem="1aE-aC-FAR" secondAttribute="bottom" constant="40" id="GHS-Wu-mxW"/>
+                            <constraint firstItem="Tgd-MO-RT9" firstAttribute="top" secondItem="j5g-9j-4zo" secondAttribute="top" id="JPM-wH-500"/>
+                            <constraint firstItem="HpQ-Db-3Kf" firstAttribute="centerX" secondItem="yJr-Tc-0yI" secondAttribute="centerX" id="Pi0-Yw-2MG"/>
+                            <constraint firstItem="1aE-aC-FAR" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" id="Rjc-TF-b5T"/>
+                            <constraint firstItem="HpQ-Db-3Kf" firstAttribute="trailing" secondItem="j5g-9j-4zo" secondAttribute="trailing" id="cEn-9L-B3g"/>
+                            <constraint firstItem="Tgd-MO-RT9" firstAttribute="leading" secondItem="1aE-aC-FAR" secondAttribute="leading" id="h5E-q5-Xq6"/>
+                            <constraint firstItem="Tgd-MO-RT9" firstAttribute="bottom" secondItem="j5g-9j-4zo" secondAttribute="bottom" id="hbM-XL-pVy"/>
+                            <constraint firstItem="1aE-aC-FAR" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="jGU-0x-7Sz"/>
+                            <constraint firstItem="yJr-Tc-0yI" firstAttribute="centerX" secondItem="1aE-aC-FAR" secondAttribute="centerX" id="oQM-K8-BRv"/>
+                            <constraint firstItem="yJr-Tc-0yI" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="144" id="qRi-cL-SL6"/>
+                            <constraint firstItem="Tgd-MO-RT9" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="76" id="rqN-hj-32o"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="genderPicker" destination="533-z1-EsR" id="xA3-cQ-fvT"/>
+                        <outlet property="nameLabel" destination="X5D-3U-XPG" id="lDu-N3-FXq"/>
+                        <outlet property="nameTextField" destination="HpQ-Db-3Kf" id="KZZ-rS-Z1t"/>
+                        <outlet property="notificationsSwitch" destination="j5g-9j-4zo" id="6um-eM-4iI"/>
+                        <outlet property="saveButton" destination="yJr-Tc-0yI" id="l1W-bW-6Co"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="32.824427480916029" y="-27.464788732394368"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="arrowshape.left.arrowshape.right.fill" catalog="system" width="128" height="54"/>
+        <systemColor name="labelColor">
+            <color white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemGreenColor">
+            <color red="0.20392156862745098" green="0.7803921568627451" blue="0.34901960784313724" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>
